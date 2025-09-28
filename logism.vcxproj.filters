@@ -15,42 +15,30 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="MainFrame.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="MyApp.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="MenuUtils.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="ProjectTreePanel.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="CircuitCanvas.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="CircuitComponent.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="Wire.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
     <ClCompile Include="main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\300-tencent_download\QQ\Downloads\mqmmw114514\mqmmw114514\MenuUtils.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\300-tencent_download\QQ\Downloads\mqmmw114514\mqmmw114514\MyApp.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\..\300-tencent_download\QQ\Downloads\mqmmw114514\mqmmw114514\ProjectTreePanel.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrame.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="MainFrame.h">
+    <ClInclude Include="..\..\..\..\..\300-tencent_download\QQ\Downloads\mqmmw114514\mqmmw114514\MainFrame.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="MenuUtils.h">
+    <ClInclude Include="..\..\..\..\..\300-tencent_download\QQ\Downloads\mqmmw114514\mqmmw114514\MenuUtils.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="ProjectTreePanel.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="Wire.h">
+    <ClInclude Include="..\..\..\..\..\300-tencent_download\QQ\Downloads\mqmmw114514\mqmmw114514\ProjectTreePanel.h">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>
